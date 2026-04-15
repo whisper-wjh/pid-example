@@ -1,7 +1,3 @@
-# 忽略培训PPT更新
-robowalker_train_slides/*
-# 不忽略PPT修订日志, 修订日志内有PPT下载链接
-!robowalker_train_slides/修订日志.md
 
 # 一般可执行文件
 /**/*.exe
@@ -54,11 +50,28 @@ robowalker_train_slides/*
 /**/.mxproject
 /**/CMakeLists.txt
 
-/**/*.o
-/**/*.d
-/**/*.elf
-/**/*.hex
-/**/*.bin
-/**/*.map
-/**/*.axf
-/**/*.log
+# ============== Keil 工程配置缓存 ==============
+**/DebugConfig/
+**/RTE/
+keilkill.bat
+# Objects 目录下所有文件
+**/Objects/
+# Listings 目录下所有文件
+**/Listings/
+# 编译产物
+**/*.o
+**/*.d
+**/*.elf
+**/*.hex
+**/*.bin
+**/*.map
+**/*.axf
+**/*.crf
+**/*.dep
+**/*.bak
+**/*.htm
+**/*.lnp
+**/*.sct
+**/*.iex
+
+
