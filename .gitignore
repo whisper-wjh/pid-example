@@ -53,3 +53,12 @@ robowalker_train_slides/*
 /**/.cproject
 /**/.mxproject
 /**/CMakeLists.txt
+
+*.o
+*.d
+*.elf
+*.hex
+*.bin
+*.map
+*.axf
+*.log
